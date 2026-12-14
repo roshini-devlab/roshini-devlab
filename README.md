@@ -1,13 +1,25 @@
 
 <div align="center">
 
-# ROShINI S
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=38DDF8&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Roshini+S+%F0%9F%91%8B;Aspiring+Software+Engineer;B.Tech+Information+Technology;Turning+Ideas+Into+Innovation+%F0%9F%9A%80" />
 
-### Aspiring Software Engineer | Building Ideas Into Technology
+<br/>
 
-*Turning curiosity into code and ideas into solutions.*
+### SOFTWARE ENGINEER IN PROGRESS
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/roshini2711)
+<p>
+  <em>Building intelligent solutions. Creating meaningful experiences.</em>
+</p>
+
+<img src="https://img.shields.io/badge/FOCUS-Software%20Development-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LEARNING-Python-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MINDSET-Innovation-059669?style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="https://github.com/roshini-devlab">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
+</a>
 
 </div>
 
@@ -15,50 +27,128 @@
 
 ## 👩‍💻 About Me
 
-Hello! I'm **Roshini**, a B.Tech Information Technology student passionate about software development and problem-solving.
+- 🎓 B.Tech Information Technology student
+- 💡 Aspiring Software Engineer
+- 🐍 Currently learning Python programming
+- 🚀 Interested in Software Development and AI-powered applications
+- 🧠 Love exploring innovative ideas and building projects
+- 🎯 Working towards becoming a skilled software developer
 
-- 🌱 Currently learning Python and software development.
-- 💡 Interested in building innovative, real-world applications.
-- 🚀 Exploring AI-powered solutions and web technologies.
-- 🎯 Working towards becoming a Software Engineer.
-- 🤝 Open to learning opportunities and collaborative projects.
+## 🌱 Currently Learning
 
-## 🛠️ Technical Skills
+<p>
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Problem_Solving-Practicing-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Git_&_GitHub-Exploring-181717?style=for-the-badge&logo=github"/>
+</p>
 
-**Languages:** Python, SQL (Learning)
+---
 
-**Web Development:** HTML, CSS, React (Exploring)
+## 🛠️ Tech Stack & Skills
 
-**Tools:** Git, GitHub
+### 💻 Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+</p>
+
+### 🌐 Web Technologies
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+### ⚙️ Tools & Platforms
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
+
+---
 
 ## 🚀 Featured Projects
 
-### 1. Problem Bank
-An AI-powered student–problem matching platform that connects students with real-world innovation challenges.
+### 1. 🧩 Problem Bank
+**AI-Powered Student–Problem Matching Platform**
 
-### 2. Sepsis AI
-An AI-based healthcare project focused on early sepsis risk identification.
+A platform that connects students with real-world problem statements using skill-based matching and recommendations.
 
-## 📚 Currently Learning
+**Technologies:** React · Vite · Tailwind CSS · Python · FastAPI · PostgreSQL
 
-- Python Programming
-- Data Structures and Algorithms
-- Problem Solving
-- Full-Stack Development
+🔗 [View Project](https://github.com/roshini-devlab/Problem-bank)
 
-## 📊 My GitHub Journey
+---
 
+### 2. 🏥 Sepsis AI
+**AI-Based Early Sepsis Risk Identification**
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=roshini-devlab&show_icons=true&theme=tokyonight)
+A healthcare-focused project exploring AI-assisted early risk identification to support timely clinical attention.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=roshini-devlab&layout=compact&theme=tokyonight)
+🔗 [View Project](https://github.com/KAAVIYAASREE-VINU)
+
+---
+
+### 3. 🏫 Campus Room Match
+**Smart Campus Room Matching Application**
+
+A web application designed to help users explore and match campus room options.
+
+🔗 [Live Demo](https://campus-room-match.lovable.app)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=roshini-devlab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshini-devlab&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=roshini-devlab&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/roshini-devlab">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/roshini-s261127">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:roshini20061127@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### "Code. Create. Innovate. Repeat."
+### ✨ "Turning curiosity into code, and ideas into innovation."
 
-Thanks for visiting my profile! ✨
+**Thanks for visiting my profile! 💜**
 
 </div>
