@@ -48,9 +48,10 @@ An AI-based healthcare project focused on early sepsis risk identification.
 
 ## 📊 My GitHub Journey
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=roshini2711&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=roshini2711&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=roshini-devlab&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=roshini-devlab&layout=compact&theme=tokyonight)
 
 ---
 
