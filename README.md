@@ -97,6 +97,9 @@ A web application designed to help users explore and match campus room options.
 
 🔗 [Live Demo](https://campus-room-match.lovable.app)
 
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
+
 ---
 
 ## 📊 GitHub Analytics
