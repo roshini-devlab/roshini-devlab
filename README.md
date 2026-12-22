@@ -214,6 +214,21 @@ AI-powered healthcare project focused on early sepsis risk identification and cl
 
 ---
 
+## 🌟 Profile Highlights
+
+🎓 **Education:** B.Tech – Information Technology
+
+💻 **Career Goal:** Aspiring Software Engineer
+
+🚀 **Internship:** OIBSIP – Web Development & Designing
+
+🛠️ **Currently Learning:** Python, Web Development, JavaScript
+
+🌱 **Currently Building:** Innovative web development projects
+
+🎯 **Goal:** Build real-world applications and improve my development skills.
+
+
 ### ✨ "Turning curiosity into code, and ideas into innovation."
 
 **Thanks for visiting my profile! 💜**
