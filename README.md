@@ -70,32 +70,34 @@
 
 ## 🚀 Featured Projects
 
-### 1. 🧩 Problem Bank
-**AI-Powered Student–Problem Matching Platform**
+### 🧠 Problem Bank – AI-Powered Student–Problem Matching
+A platform that connects students with organizations through innovation challenges and intelligent skill-based matching.
 
-A platform that connects students with real-world problem statements using skill-based matching and recommendations.
+**Tech Stack:** React • Vite • Tailwind CSS • Python • FastAPI • PostgreSQL
 
-**Technologies:** React · Vite · Tailwind CSS · Python · FastAPI · PostgreSQL
-
-🔗 [View Project](https://github.com/roshini-devlab/Problem-bank)
+[🔗 View Project](https://github.com/roshini-devlab/Problem-bank)
 
 ---
 
-### 2. 🏥 Sepsis AI
-**AI-Based Early Sepsis Risk Identification**
+### 🏥 Sepsis AI
+An AI-based healthcare project focused on sepsis-related analysis.
 
-A healthcare-focused project exploring AI-assisted early risk identification to support timely clinical attention.
+**Focus:** Healthcare • Artificial Intelligence
 
-🔗 [View Project](https://github.com/KAAVIYAASREE-VINU)
+[🔗 View GitHub Profile](https://github.com/KAAVIYAASREE-VINU)
+
+---
+
+### 🏡 Campus Room Match
+A web application designed to help students find suitable campus roommates.
+
+**Focus:** Web Development • Student Solutions
+
+[🌐 Live Demo](https://campus-room-match.lovable.app)
 
 ---
 
 ### 3. 🏫 Campus Room Match
-**Smart Campus Room Matching Application**
-
-A web application designed to help users explore and match campus room options.
-
-🔗 [Live Demo](https://campus-room-match.lovable.app)
 
 <!-- PROJECTS:START -->
 
