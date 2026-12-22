@@ -145,7 +145,18 @@ A web application designed to help users explore and match campus room options.
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+</div> 
+
+## 📈 LeetCode Performance
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/roshini2726?theme=dark&font=Baloo_2)](https://leetcode.com/u/roshini2726/)
+
 </div>
+
+---
+
 
 ---
 
