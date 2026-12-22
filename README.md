@@ -117,10 +117,9 @@ A web application designed to help users explore and match campus room options.
 
 ## 🐍 Contribution Activity
 
+
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-
+  <img src="https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 </div>
 
 ---
