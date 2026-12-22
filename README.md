@@ -195,6 +195,14 @@ AI-powered healthcare project focused on early sepsis risk identification and cl
 
 <div align="center">
 
+## ⚡ Recent GitHub Activity
+
+<!-- ACTIVITY:START -->
+Loading recent GitHub activity...
+<!-- ACTIVITY:END -->
+
+---
+
 ### ✨ "Turning curiosity into code, and ideas into innovation."
 
 **Thanks for visiting my profile! 💜**
