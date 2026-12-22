@@ -98,6 +98,37 @@ A web application designed to help users explore and match campus room options.
 🔗 [Live Demo](https://campus-room-match.lovable.app)
 
 <!-- PROJECTS:START -->
+
+### 🚀 [OIBSIP](https://github.com/roshini-devlab/OIBSIP)
+Explore this project on GitHub.
+**Language:** CSS
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/OIBSIP)
+
+### 🚀 [Task04_TASKORA_PRO](https://github.com/roshini-devlab/Task04_TASKORA_PRO)
+Explore this project on GitHub.
+**Language:** CSS
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/Task04_TASKORA_PRO)
+
+### 🚀 [Neuroverse-Pro](https://github.com/roshini-devlab/Neuroverse-Pro)
+Explore this project on GitHub.
+**Language:** JavaScript
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/Neuroverse-Pro)
+
+### 🚀 [chronoTrack--pro](https://github.com/roshini-devlab/chronoTrack--pro)
+Explore this project on GitHub.
+**Language:** JavaScript
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/chronoTrack--pro)
+
+### 🚀 [task01_skillNest](https://github.com/roshini-devlab/task01_skillNest)
+Explore this project on GitHub.
+**Language:** CSS
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/task01_skillNest)
+
+### 🚀 [SEPSIS_AI](https://github.com/roshini-devlab/SEPSIS_AI)
+AI-powered healthcare project focused on early sepsis risk identification and clinical decision support.
+**Language:** TypeScript
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/SEPSIS_AI)
+
 <!-- PROJECTS:END -->
 
 ---
