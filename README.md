@@ -1,290 +1,237 @@
 <div align="center">
 
-<img src=""https://capsule-render.vercel.app/api?type=waving&color=0:080A1A,45:28145E,100:00D9FF&height=220&section=header&text=ROSHINI&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20SOFTWARE%20ENGINEER%20%7C%20WEB%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" (https://capsule-render.vercel.app/api?type=waving&color=0:080A1A,45:28145E,100:00D9FF&height=220&section=header&text=ROSHINI&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20SOFTWARE%20ENGINEER%20%7C%20WEB%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn)" width="100%"/>
-
-<img src=""https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+digital+world!;I+turn+ideas+into+applications.;Learning+%7C+Building+%7C+Innovating;One+commit+at+a+time" (https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+digital+world!;I+turn+ideas+into+applications.;Learning+%7C+Building+%7C+Innovating;One+commit+at+a+time)." alt="Typing introduction"/>
-
-"CODE. CREATE. INNOVATE. REPEAT."
-
-B.Tech Information Technology | Aspiring Software Engineer
-
-<a href=""https://github.com/roshini-devlab" (https://github.com/roshini-devlab)">
-<img src=""https://img.shields.io/badge/GitHub-Explore_My_Work-171717?style=for-the-badge&logo=github" (https://img.shields.io/badge/GitHub-Explore_My_Work-171717?style=for-the-badge&logo=github)"/>
-</a>
-<a href=""https://www.linkedin.com/in/roshini-s261127" (https://www.linkedin.com/in/roshini-s261127)">
-<img src=""https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)"/>
-</a>
-<a href="mailto:roshini20061127@gmail.com">
-<img src=""https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail" (https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail)"/>
-</a>
-
-</div>
-
----
-
-<h2 align="center">✦ 01 / ABOUT ME</h2>
-
-<div align="center">
-
-Hello, I'm Roshini! 👋
-
-An Information Technology student passionate about software development, creative problem-solving and building meaningful digital experiences.
-
-</div>
-
-- 🎓 Pursuing B.Tech in Information Technology.
-- 💻 Exploring software engineering and modern web technologies.
-- 🚀 Currently working on OIBSIP Web Development & Designing internship tasks.
-- 🐍 Learning Python and strengthening programming fundamentals.
-- 🌐 Creating responsive and user-friendly web applications.
-- 🧠 Interested in Artificial Intelligence and full-stack development.
-- 🎯 Working towards becoming a skilled Software Engineer.
-
-«"Great ideas become reality when curiosity meets consistent action."»
-
----
-
-<h2 align="center">✦ 02 / TECHNOLOGY STACK</h2>
-
-<div align="center">
-
-Programming Languages
-
-<img src=""https://skillicons.dev/icons?i=python,c,js&theme=dark" (https://skillicons.dev/icons?i=python,c,js&theme=dark)"/>
-
-Frontend Development
-
-<img src=""https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark" (https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark)"/>
-
-Backend & Databases
-
-<img src=""https://skillicons.dev/icons?i=fastapi,postgresql,mysql&theme=dark" (https://skillicons.dev/icons?i=fastapi,postgresql,mysql&theme=dark)"/>
-
-Development Tools
-
-<img src=""https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" (https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark)"/>
-
-</div>
-
----
-
-<h2 align="center">✦ 03 / MY DEVELOPER JOURNEY</h2>
-
-<div align="center">
-
-Milestone| Journey
-🎓 Education| B.Tech Information Technology
-🐍 Programming| Python fundamentals and practice
-🌐 Development| Building web applications
-💼 Internship| OIBSIP – Web Development & Designing
-🧩 Problem Solving| Improving coding logic
-🚀 Career Goal| Software Engineer
-
-My Development Cycle
-
-"DISCOVER" → "LEARN" → "BUILD" → "TEST" → "GROW"
-
-</div>
-
----
-
-<h2 align="center">✦ 04 / GITHUB ANALYTICS</h2>
-
-<div align="center">
-
-<img width="49%" src=""https://github-readme-stats.vercel.app/api?username=roshini-devlab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" (https://github-readme-stats.vercel.app/api?username=roshini-devlab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true)"/>
-
-<img width="49%" src=""https://github-readme-stats.vercel.app/api/top-langs/?username=roshini-devlab&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" (https://github-readme-stats.vercel.app/api/top-langs/?username=roshini-devlab&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=38DDF8&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Roshini+S+%F0%9F%91%8B;Aspiring+Software+Engineer;B.Tech+Information+Technology;Turning+Ideas+Into+Innovation+%F0%9F%9A%80" />
 
 <br/>
 
-<img width="75%" src=""https://streak-stats.demolab.com?user=roshini-devlab&theme=tokyonight&hide_border=true" (https://streak-stats.demolab.com?user=roshini-devlab&theme=tokyonight&hide_border=true)"/>
+### SOFTWARE ENGINEER IN PROGRESS
 
-</div>
+<p>
+  <em>Building intelligent solutions. Creating meaningful experiences.</em>
+</p>
 
----
-
-<h2 align="center">✦ 05 / LEETCODE CODING DASHBOARD</h2>
-
-<div align="center">
-
-🧩 My Problem-Solving Journey
-
-<a href=""https://leetcode.com/u/roshini2726/" (https://leetcode.com/u/roshini2726/)">
-<img src=""https://img.shields.io/badge/LEETCODE-ROSHINI2726-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" (https://img.shields.io/badge/LEETCODE-ROSHINI2726-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)"/>
-</a>
+<img src="https://img.shields.io/badge/FOCUS-Software%20Development-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LEARNING-Python-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MINDSET-Innovation-059669?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src=""https://leetcard.jacoblin.cool/roshini2726?theme=dark&font=Baloo_2&ext=heatmap" (https://leetcard.jacoblin.cool/roshini2726?theme=dark&font=Baloo_2&ext=heatmap)" width="95%" alt="Roshini LeetCode statistics and submission heatmap"/>
-
-<br/>
-
-<a href=""https://leetcode.com/u/roshini2726/" (https://leetcode.com/u/roshini2726/)">
-<img src=""https://img.shields.io/badge/OPEN_MY_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" (https://img.shields.io/badge/OPEN_MY_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)"/>
+<a href="https://github.com/roshini-devlab">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<br/><br/>
-
-Learning algorithms, strengthening logic and solving problems one challenge at a time.
-
 </div>
 
 ---
 
-<h2 align="center">✦ 06 / FEATURED PROJECTS</h2>
+## 👩‍💻 About Me
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- 🎓 B.Tech Information Technology student
+- 💡 Aspiring Software Engineer
+- 🐍 Currently learning Python programming
+- 🚀 Interested in Software Development and AI-powered applications
+- 🧠 Love exploring innovative ideas and building projects
+- 🎯 Working towards becoming a skilled software developer
 
-🧠 Problem Bank
+## 🌱 Currently Learning
 
-AI-powered student and problem matching platform.
-
-Technology
-
-React • Vite • Tailwind CSS • Python • FastAPI • PostgreSQL
-
-Connects students with innovation challenges through skill-based matching.
-
-<a href=""https://github.com/roshini-devlab/Problem-bank" (https://github.com/roshini-devlab/Problem-bank)">
-<img src=""https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black" (https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black)"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-🏡 Campus Room Match
-
-A student-focused roommate discovery platform.
-
-Focus
-
-Web Development • Student Solutions
-
-Designed to help students discover suitable roommates through an online platform.
-
-<a href=""https://campus-room-match.lovable.app" (https://campus-room-match.lovable.app)">
-<img src=""https://img.shields.io/badge/LIVE_DEMO-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" (https://img.shields.io/badge/LIVE_DEMO-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
-🏥 Sepsis AI
-
-A healthcare-focused AI project.
-
-Focus: Artificial Intelligence • Healthcare Technology • Innovation
-
-<a href=""https://github.com/KAAVIYAASREE-VINU" (https://github.com/KAAVIYAASREE-VINU)">
-<img src=""https://img.shields.io/badge/EXPLORE_DEVELOPER_PROFILE-00E5FF?style=for-the-badge&logo=github&logoColor=black" (https://img.shields.io/badge/EXPLORE_DEVELOPER_PROFILE-00E5FF?style=for-the-badge&logo=github&logoColor=black)"/>
-</a>
-
-</td>
-</tr>
-</table>
+<p>
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Problem_Solving-Practicing-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Git_&_GitHub-Exploring-181717?style=for-the-badge&logo=github"/>
+</p>
 
 ---
 
-<h2 align="center">✦ 07 / EXPERIENCE & ACHIEVEMENTS</h2>
+## 🛠️ Tech Stack & Skills
 
-<div align="center">
+### 💻 Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+</p>
 
-💼 Experience| 🚀 Development
-OIBSIP Internship| Practical web development
-Web Development & Designing| Project building
-Technical learning| Continuous improvement
+### 🌐 Web Technologies
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
-</div>
-
-My Professional Goals
-
-- Build real-world applications.
-- Improve programming and problem-solving skills.
-- Explore full-stack development.
-- Learn modern software engineering practices.
-- Contribute to innovative technology projects.
-
----
-
-<h2 align="center">✦ 08 / LEARNING DASHBOARD</h2>
-
-Learning Area| Current Focus
-🐍 Python| Programming fundamentals
-🌐 HTML, CSS, JS| Responsive web development
-⚛️ React| Frontend interfaces
-🔧 FastAPI| Backend fundamentals
-🗄️ PostgreSQL| Database concepts
-🧠 AI| Exploring practical applications
-
-<div align="center">
-
-CURIOSITY IS MY FUEL. CONSISTENCY IS MY POWER.
-
-</div>
+### ⚙️ Tools & Platforms
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
 
 ---
 
-<h2 align="center">✦ 09 / CONNECT WITH ME</h2>
+## 🚀 Featured Projects
 
-<div align="center">
+### 🧠 Problem Bank – AI-Powered Student–Problem Matching
+A platform that connects students with organizations through innovation challenges and intelligent skill-based matching.
 
-<a href=""https://github.com/roshini-devlab" (https://github.com/roshini-devlab)"> <img src=""https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)"/> </a> <a href=""https://www.linkedin.com/in/roshini-s261127" (https://www.linkedin.com/in/roshini-s261127)"> <img src=""https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" (https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)"/> </a> <a href=""https://leetcode.com/u/roshini2726/" (https://leetcode.com/u/roshini2726/)"> <img src=""https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" (https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)"/> </a> <a href="mailto:roshini20061127@gmail.com"> <img src=""https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" (https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)"/> </a>
+**Tech Stack:** React • Vite • Tailwind CSS • Python • FastAPI • PostgreSQL
 
-<br/><br/>
-
-Open to learning, collaboration, internships and new opportunities.
-
-</div>
+[🔗 View Project](https://github.com/roshini-devlab/Problem-bank)
 
 ---
 
-<h2 align="center">✦ 10 / CONTRIBUTION UNIVERSE</h2>
+### 🏥 Sepsis AI
+An AI-based healthcare project focused on sepsis-related analysis.
 
-<div align="center">
+**Focus:** Healthcare • Artificial Intelligence
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=""https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake-dark.svg" (https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake-dark.svg)">
-  <source media="(prefers-color-scheme: light)" srcset=""https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake.svg" (https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake.svg)">
-  <img src=""https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake.svg" (https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake.svg)" alt="GitHub contribution snake" width="100%"/>
-</picture>
-
-</div>
+[🔗 View GitHub Profile](https://github.com/KAAVIYAASREE-VINU)
 
 ---
 
-<h2 align="center">✦ 11 / LATEST PROJECTS</h2>
+### 🏡 Campus Room Match
+A web application designed to help students find suitable campus roommates.
+
+**Focus:** Web Development • Student Solutions
+
+[🌐 Live Demo](https://campus-room-match.lovable.app)
+
+---
+
+### 3. 🏫 Campus Room Match
 
 <!-- PROJECTS:START -->
 
-Loading latest projects...
+### 🚀 [OIBSIP](https://github.com/roshini-devlab/OIBSIP)
+Explore this project on GitHub.
+**Language:** CSS
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/OIBSIP)
+
+### 🚀 [Task04_TASKORA_PRO](https://github.com/roshini-devlab/Task04_TASKORA_PRO)
+Explore this project on GitHub.
+**Language:** CSS
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/Task04_TASKORA_PRO)
+
+### 🚀 [Neuroverse-Pro](https://github.com/roshini-devlab/Neuroverse-Pro)
+Explore this project on GitHub.
+**Language:** JavaScript
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/Neuroverse-Pro)
+
+### 🚀 [chronoTrack--pro](https://github.com/roshini-devlab/chronoTrack--pro)
+Explore this project on GitHub.
+**Language:** JavaScript
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/chronoTrack--pro)
+
+### 🚀 [task01_skillNest](https://github.com/roshini-devlab/task01_skillNest)
+Explore this project on GitHub.
+**Language:** CSS
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/task01_skillNest)
+
+### 🚀 [SEPSIS_AI](https://github.com/roshini-devlab/SEPSIS_AI)
+AI-powered healthcare project focused on early sepsis risk identification and clinical decision support.
+**Language:** TypeScript
+**Repository:** [View on GitHub](https://github.com/roshini-devlab/SEPSIS_AI)
 
 <!-- PROJECTS:END -->
 
 ---
 
-<h2 align="center">✦ 12 / RECENT ACTIVITY</h2>
+## 📊 GitHub Analytics
 
-<!-- ACTIVITY:START -->
+<div align="center">
 
-Loading recent GitHub activity...
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=roshini-devlab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<!-- ACTIVITY:END -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshini-devlab&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=roshini-devlab&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/roshini-devlab/roshini-devlab/output/github-contribution-grid-snake.svg">
+</picture>
+
+
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/roshini-devlab">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/roshini-s261127">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/roshini2726/" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="mailto:roshini20061127@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div> 
+
+## 📈 LeetCode Performance
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/roshini2726?theme=dark&font=Baloo_2)](https://leetcode.com/u/roshini2726/)
+
+</div>
+
+---
+
 
 ---
 
 <div align="center">
 
-<img src=""https://capsule-render.vercel.app/api?type=waving&color=0:080A1A,45:28145E,100:00D9FF&height=140&section=footer" (https://capsule-render.vercel.app/api?type=waving&color=0:080A1A,45:28145E,100:00D9FF&height=140&section=footer)" width="100%"/>
+## ⚡ Recent GitHub Activity
 
-THANK YOU FOR VISITING MY DIGITAL SPACE! 💜
+<!-- ACTIVITY:START -->
+- CommitComment in [roshini-devlab/roshini-devlab](https://github.com/roshini-devlab/roshini-devlab) — 2026-12-22
+- Pushed 0 commit(s) in [roshini-devlab/OIBSIP](https://github.com/roshini-devlab/OIBSIP) — 2026-12-17
+- Created branch in [roshini-devlab/OIBSIP](https://github.com/roshini-devlab/OIBSIP) — 2026-12-16
+- Pushed 0 commit(s) in [roshini-devlab/OIBSIP](https://github.com/roshini-devlab/OIBSIP) — 2026-12-16
+- Created branch in [roshini-devlab/Task04_TASKORA_PRO](https://github.com/roshini-devlab/Task04_TASKORA_PRO) — 2026-12-16
+- Pushed 0 commit(s) in [roshini-devlab/roshini-devlab](https://github.com/roshini-devlab/roshini-devlab) — 2026-12-14
+- Pushed 0 commit(s) in [roshini-devlab/roshini-devlab](https://github.com/roshini-devlab/roshini-devlab) — 2026-12-14
+- Created branch in [roshini-devlab/roshini-devlab](https://github.com/roshini-devlab/roshini-devlab) — 2026-12-14
+<!-- ACTIVITY:END -->
 
-Keep Learning. Keep Building. Keep Innovating.
+---
 
-<img src=""https://komarev.com/ghpvc/?username=roshini-devlab&style=for-the-badge&color=8A2BE2&label=PROFILE+VISITORS" (https://komarev.com/ghpvc/?username=roshini-devlab&style=for-the-badge&color=8A2BE2&label=PROFILE+VISITORS)" alt="Profile visitors"/>
+## 🌟 Profile Highlights
+
+🎓 **Education:** B.Tech – Information Technology
+
+💻 **Career Goal:** Aspiring Software Engineer
+
+🚀 **Internship:** OIBSIP – Web Development & Designing
+
+🛠️ **Currently Learning:** Python, Web Development, JavaScript
+
+🌱 **Currently Building:** Innovative web development projects
+
+🎯 **Goal:** Build real-world applications and improve my development skills.
+
+
+### ✨ "Turning curiosity into code, and ideas into innovation."
+
+**Thanks for visiting my profile! 💜**
 
 </div>
