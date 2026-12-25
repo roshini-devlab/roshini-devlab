@@ -25,12 +25,11 @@
 ---
 <div align="center">
 
-###  PROFILE VISITORS
+##  PROFILE VISITORS
 
-![Visitors](https://komarev.com/ghpvc/?username=roshini-devlab&label=Visitors&color=blueviolet&style=flat-square)
+<img src="https://count.getloli.com/@roshini-devlab?name=roshini-devlab&theme=booru-lewd&padding=7&offset=0&scale=1&pixelated=1&darkmode=auto" alt="Profile Visitors"/>
 
 </div>
-
 ## 👩‍💻 About Me
 
 - 🎓 B.Tech Information Technology student
