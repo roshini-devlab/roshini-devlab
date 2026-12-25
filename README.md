@@ -27,7 +27,7 @@
 
 ##  PROFILE VISITORS
 
-<img src="https://count.getloli.com/@roshini-devlab?name=roshini-devlab&theme=booru-lewd&padding=7&offset=0&scale=1&pixelated=1&darkmode=auto" alt="Profile Visitors"/>
+<img src="https://komarev.com/ghpvc/?username=roshini-devlab&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" />
 
 </div>
 ## 👩‍💻 About Me
