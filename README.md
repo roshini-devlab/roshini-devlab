@@ -25,9 +25,9 @@
 ---
 <div align="center">
 
-## 👁️ PROFILE VISITORS
+###  PROFILE VISITORS
 
-<img src="https://komarev.com/ghpvc/?username=roshini-devlab&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" />
+![Visitors](https://komarev.com/ghpvc/?username=roshini-devlab&label=Visitors&color=blueviolet&style=flat-square)
 
 </div>
 
